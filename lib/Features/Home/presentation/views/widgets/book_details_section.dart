@@ -14,7 +14,7 @@ class BookDetailsSection extends StatelessWidget {
       children: [
         Padding(
           padding: EdgeInsets.symmetric(horizontal: width * .22),
-          child: const FeaturedListViewItem(),
+          child: const FeaturedListViewItem(imageUrl: 'http://books.google.com/books/content?id=K-1j2_zwhnEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api',),
         ),
         const SizedBox(height: 25),
         const Text('The Jungle Book', style: Styles.titleStyle20),

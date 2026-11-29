@@ -2,7 +2,9 @@ import 'package:bookly/core/utils/assets.dart';
 import 'package:flutter/material.dart';
 
 class FeaturedListViewItem extends StatelessWidget {
-  const new({super.key});
+
+  final String imageUrl;
+  const new({super.key, required this.imageUrl});
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +14,7 @@ class FeaturedListViewItem extends StatelessWidget {
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(16),
           image: DecorationImage(
-            image: AssetImage(AssetsData.test),
+            image: NetworkImage(imageUrl),
             fit: BoxFit.fill,
           ),
         ),

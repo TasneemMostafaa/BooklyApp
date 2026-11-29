@@ -13,7 +13,7 @@ class SimilarBooksListView extends StatelessWidget {
         itemBuilder: (context, index) {
           return Padding(
             padding: const EdgeInsets.all(5.0),
-            child: FeaturedListViewItem(),
+            child: FeaturedListViewItem(imageUrl: 'http://books.google.com/books/content?id=K-1j2_zwhnEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api',),
           );
         },
       ),
