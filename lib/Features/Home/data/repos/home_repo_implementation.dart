@@ -9,13 +9,12 @@ import 'package:dio/dio.dart';
 class HomeRepoImplementation implements HomeRepo{
 
   final ApiService apiService;
-  final ApiKeys _apiKeys;
 
-  new(this.apiService, this._apiKeys);
+  HomeRepoImplementation(this.apiService);
   @override
   Future<Either<Failures, List<BookModel>>> fetchNewestBooks() async{
     try{
-      var data = await apiService.get(endpoint: 'volumes?key=$_apiKeys&filter=free-ebooks&q=subjec: Programming&Sorting=newest');
+      var data = await apiService.get(endpoint: 'volumes?key=${ApiKeys.googleBooksApiKey}&filter=free-ebooks&q=subject:Programming&Sorting=newest');
       List<BookModel> books=[];
       for(var item in data['items']){
         books.add(BookModel.fromJson(item));
@@ -32,7 +31,7 @@ class HomeRepoImplementation implements HomeRepo{
   @override
   Future<Either<Failures, List<BookModel>>> fetchFeaturedBooks() async{
     try{
-      var data = await apiService.get(endpoint: 'volumes?key=$_apiKeys&filter=free-ebooks&q=subjec: Programming');
+      var data = await apiService.get(endpoint: 'volumes?key=${ApiKeys.googleBooksApiKey}&filter=free-ebooks&q=subjec: Programming');
       List<BookModel> books=[];
       for(var item in data['items']){
         books.add(BookModel.fromJson(item));

@@ -9,5 +9,5 @@ final getIt = GetIt.instance;
 
 void setupServiceLocator(){
   getIt.registerSingleton<ApiService>(ApiService(Dio()));
-  getIt.registerSingleton<HomeRepoImplementation>(HomeRepoImplementation(ApiService(Dio()), ApiKeys()));
+  getIt.registerSingleton<HomeRepoImplementation>(HomeRepoImplementation(ApiService(Dio())));
 }
