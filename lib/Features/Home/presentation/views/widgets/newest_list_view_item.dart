@@ -5,7 +5,7 @@ import 'package:bookly/core/utils/styles.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-class BestSellerListViewItem extends StatelessWidget {
+class NewestListViewItem extends StatelessWidget {
   const new({super.key});
 
   @override
