@@ -7,6 +7,6 @@ class CustomErrorWidget extends StatelessWidget {
   final String errMsg;
   @override
   Widget build(BuildContext context) {
-    return  Text(errMsg, style: Styles.titleStyle16,);
+    return  Center(child: Text(errMsg, style: Styles.titleStyle16,));
   }
 }
