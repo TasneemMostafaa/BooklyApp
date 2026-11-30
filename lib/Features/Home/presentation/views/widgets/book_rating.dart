@@ -3,8 +3,10 @@ import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 class BookRating extends StatelessWidget {
-  const new({super.key, this.mainAxisAlignment = MainAxisAlignment.start});
+  const new({super.key, this.mainAxisAlignment = MainAxisAlignment.start, required this.count, required this.rating});
 
+  final int rating;
+  final int count;
   final MainAxisAlignment mainAxisAlignment;
   @override
   Widget build(BuildContext context) {
@@ -18,14 +20,14 @@ class BookRating extends StatelessWidget {
         ),
         const SizedBox(width: 6.3),
         Text(
-          '4.8',
+          '$rating',
           style: Styles.titleStyle16.copyWith(fontWeight: FontWeight.w600),
         ),
         const SizedBox(width: 5),
         Opacity(
           opacity: .5,
           child: Text(
-            '(2450)',
+            '($count)',
             style: Styles.titleStyle14.copyWith(fontWeight: FontWeight.w600),
           ),
         ),

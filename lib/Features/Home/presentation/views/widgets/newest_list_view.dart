@@ -21,7 +21,7 @@ class NewestListView extends StatelessWidget {
           itemBuilder: (context, index) {
             return Padding(
               padding: const EdgeInsets.symmetric(vertical: 10),
-              child: NewestListViewItem(),
+              child: NewestListViewItem(bookModel: state.books[index],),
             );
           },
         );

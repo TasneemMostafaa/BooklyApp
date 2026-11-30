@@ -30,7 +30,7 @@ class BookDetailsSection extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 8),
-        const BookRating(mainAxisAlignment: MainAxisAlignment.center),
+        const BookRating(rating: 0, count: 0 ,mainAxisAlignment: MainAxisAlignment.center),
         const SizedBox(height: 30),
         const BooksAction(),
       ],
