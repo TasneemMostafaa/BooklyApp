@@ -21,7 +21,7 @@ class NewestListViewItem extends StatelessWidget {
         height: 120,
         child: Row(
           children: [
-            FeaturedListViewItem(imageUrl: bookModel.volumeInfo.imageLinks.thumbnail),
+            FeaturedListViewItem(imageUrl: bookModel.volumeInfo.imageLinks?.thumbnail??''),
             SizedBox(width: 30),
             Expanded(
               child: Column(
@@ -50,7 +50,7 @@ class NewestListViewItem extends StatelessWidget {
                         ),
                       ),
                       Spacer(),
-                      BookRating(rating: 0, count: 0,),
+                      BookRating(rating: 5, count: 1,),
                     ],
                   ),
                 ],

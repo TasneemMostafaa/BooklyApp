@@ -22,7 +22,7 @@ class FeaturedBooksListView extends StatelessWidget {
               itemBuilder: (context, index) {
                 return Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: FeaturedListViewItem(imageUrl: state.books[index].volumeInfo.imageLinks.thumbnail,),
+                  child: FeaturedListViewItem(imageUrl: state.books[index].volumeInfo.imageLinks?.thumbnail??'',),
                 );
               },
             ),
