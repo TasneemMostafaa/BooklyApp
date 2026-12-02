@@ -45,4 +45,20 @@ class HomeRepoImplementation implements HomeRepo{
     }
   }
 
+  @override
+  Future<Either<Failures, List<BookModel>>> fetchSimilarBooks({required String category}) async{
+    try{
+      var data = await apiService.get(endpoint: 'volumes?key=${ApiKeys.googleBooksApiKey}&filter=free-ebooks&q=subject: computer science&Sorting=relevance');
+      List<BookModel> books=[];
+      for(var item in data['items']){
+        books.add(BookModel.fromJson(item));
+      }
+      return right(books);
+    }catch(e){
+      if(e is DioException){
+        return left(ServerFailure.fromDioException(e));
+      }
+      return left(ServerFailure(e.toString()));
+    }
+  }
 }
