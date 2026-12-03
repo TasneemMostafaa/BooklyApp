@@ -16,12 +16,13 @@ class SimilarBooksListView extends StatelessWidget {
           return SizedBox(
           height: MediaQuery.of(context).size.height * .15,
           child: ListView.builder(
+            itemCount: state.books.length,
             scrollDirection: Axis.horizontal,
             itemBuilder: (context, index) {
               return Padding(
                 padding: const EdgeInsets.all(5.0),
                 child: FeaturedListViewItem(
-                  imageUrl: 'http://books.google.com/books/content?id=K-1j2_zwhnEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api',
+                  imageUrl: state.books[index].volumeInfo.imageLinks?.thumbnail??'',
                 ),
               );
             },

@@ -1,3 +1,4 @@
+import 'package:bookly/Features/Home/data/models/book_model/book_model.dart';
 import 'package:bookly/Features/Home/presentation/views/widgets/book_rating.dart';
 import 'package:bookly/Features/Home/presentation/views/widgets/books_action.dart';
 import 'package:bookly/Features/Home/presentation/views/widgets/featured_list_view_item.dart';
@@ -5,7 +6,8 @@ import 'package:bookly/core/utils/styles.dart';
 import 'package:flutter/material.dart';
 
 class BookDetailsSection extends StatelessWidget {
-  const new({super.key});
+  const new({super.key, required this.bookModel});
+  final BookModel bookModel;
 
   @override
   Widget build(BuildContext context) {
@@ -14,15 +16,15 @@ class BookDetailsSection extends StatelessWidget {
       children: [
         Padding(
           padding: EdgeInsets.symmetric(horizontal: width * .22),
-          child: const FeaturedListViewItem(imageUrl: 'http://books.google.com/books/content?id=K-1j2_zwhnEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api',),
+          child: FeaturedListViewItem(imageUrl: bookModel.volumeInfo.imageLinks?.thumbnail??'',),
         ),
         const SizedBox(height: 25),
-        const Text('The Jungle Book', style: Styles.titleStyle20),
+        Text(bookModel.volumeInfo.title??'', style: Styles.titleStyle20, textAlign: TextAlign.center,),
         const SizedBox(height: 4),
         Opacity(
           opacity: .7,
           child: Text(
-            'Radyard Kipling',
+            bookModel.volumeInfo.authors?[0]??'',
             style: Styles.titleStyle16.copyWith(
               fontStyle: FontStyle.italic,
               fontWeight: FontWeight.w500,

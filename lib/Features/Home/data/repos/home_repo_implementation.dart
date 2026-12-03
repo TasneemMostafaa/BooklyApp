@@ -31,7 +31,7 @@ class HomeRepoImplementation implements HomeRepo{
   @override
   Future<Either<Failures, List<BookModel>>> fetchFeaturedBooks() async{
     try{
-      var data = await apiService.get(endpoint: 'volumes?key=${ApiKeys.googleBooksApiKey}&filter=free-ebooks&q=AI');
+      var data = await apiService.get(endpoint: 'volumes?key=${ApiKeys.googleBooksApiKey}&filter=free-ebooks&q=Engineering');
       List<BookModel> books=[];
       for(var item in data['items']){
         books.add(BookModel.fromJson(item));
