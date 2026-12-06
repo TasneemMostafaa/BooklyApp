@@ -17,7 +17,10 @@ class BooksAction extends StatelessWidget {
         children: [
           Expanded(
             child: CustomButton(
-              text: "Free",
+              text: "Buy",
+              onPressed: (){
+                launchCustomUrl(context, bookModel.saleInfo?.buyLink??'');
+              },
               textColor: Colors.black,
               backgroundColor: Colors.white,
               borderRadius: BorderRadius.only(

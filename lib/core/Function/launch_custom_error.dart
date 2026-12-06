@@ -8,7 +8,7 @@ Future<void> launchCustomUrl(context, String? url)async {
       await launchUrl(uri);
 }
 else{
-  customSnackBar(context, 'Cannot lainch $url');
+  customSnackBar(context, 'Cannot launch $url');
 }
  }
 }

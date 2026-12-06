@@ -30,7 +30,7 @@ class NewestListViewItem extends StatelessWidget {
                   SizedBox(
                     width: MediaQuery.of(context).size.width * 0.5,
                     child: Text(
-                      bookModel.volumeInfo.title!,
+                      bookModel.volumeInfo.title??'',
                       style: Styles.titleStyle16,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,

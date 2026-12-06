@@ -1,3 +1,4 @@
+import 'package:bookly/core/widgets/custom_error_widget.dart';
 import 'package:equatable/equatable.dart';
 
 import 'image_links.dart';
@@ -74,7 +75,7 @@ class VolumeInfo extends Equatable {
         : PanelizationSummary.fromJson(
             json['panelizationSummary'] as Map<String, dynamic>,
           ),
-    imageLinks: ImageLinks.fromJson(json['imageLinks'] as Map<String, dynamic>),
+    imageLinks:json['imageLinks']==null?null:  ImageLinks.fromJson(json['imageLinks'] as Map<String, dynamic>),
     language: json['language'] as String?,
     previewLink: json['previewLink'] as String?,
     infoLink: json['infoLink'] as String?,
