@@ -1,6 +1,22 @@
-# bookly
+# BooklyApp
 
-A new Flutter project.
+A Flutter application for discovering and exploring books using Google Books API
+
+## Features
+
+- Browse features books
+- Explore newest books
+- View book details
+- Fetch book information from Google Books API
+
+## Technologies
+
+- Flutter and Dart
+- Dio
+- Google Books API
+- Cubit
+- GoRouter
+- MVVM
 
 ## Getting Started
 
