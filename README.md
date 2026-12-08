@@ -20,14 +20,11 @@ A Flutter application for discovering and exploring books using Google Books API
 
 ## Screenshots
 
-### Splash View
-![Splash View](screenshots/SplashView.jpeg)
-
-### Home View
-![Home View](screenshots/HomeView.jpeg)
-
-### Book Details View
-![Book Details View](screenshots/BookDetailsViewView.jpeg)
+<p align="center">
+  <img src="screenshots/SplashView.jpeg" width="250">
+  <img src="screenshots/HomeView.jpeg" width="250">
+  <img src="screenshots/BookDetailsView.jpeg" width="250">
+</p>
 
 
 
